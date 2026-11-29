@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T17:04:28.945636",
+  "timestamp": "2026-11-29T23:16:24.042318",
   "new_slots": [],
   "all_slots": [
     {
@@ -103,10 +103,5 @@
       "period": "20:00 - 21:30"
     }
   ],
-  "disappeared_slots": [
-    {
-      "date": "2026-12-02",
-      "court": "Padel indoor 10"
-    }
-  ]
+  "disappeared_slots": []
 }
