@@ -1,17 +1,7 @@
 {
-  "timestamp": "2026-12-04T21:56:09.991138",
+  "timestamp": "2026-12-05T03:23:38.530390",
   "new_slots": [],
   "all_slots": [
-    {
-      "date": "2026-12-04",
-      "court": "Padel outdoor 1",
-      "period": "20:00 - 21:30"
-    },
-    {
-      "date": "2026-12-04",
-      "court": "Padel outdoor 2",
-      "period": "20:00 - 21:30"
-    },
     {
       "date": "2026-12-07",
       "court": "Padel outdoor 1",
@@ -163,5 +153,14 @@
       "period": "20:00 - 21:30"
     }
   ],
-  "disappeared_slots": []
+  "disappeared_slots": [
+    {
+      "date": "2026-12-04",
+      "court": "Padel outdoor 2"
+    },
+    {
+      "date": "2026-12-04",
+      "court": "Padel outdoor 1"
+    }
+  ]
 }
