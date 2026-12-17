@@ -1,6 +1,11 @@
 {
-  "timestamp": "2026-12-17T08:43:22.948831",
-  "new_slots": [],
+  "timestamp": "2026-12-17T15:38:09.356754",
+  "new_slots": [
+    {
+      "date": "2026-12-23",
+      "court": "Padel indoor 8"
+    }
+  ],
   "all_slots": [
     {
       "date": "2026-12-18",
@@ -40,6 +45,11 @@
     {
       "date": "2026-12-18",
       "court": "Padel indoor 12",
+      "period": "20:00 - 21:30"
+    },
+    {
+      "date": "2026-12-23",
+      "court": "Padel indoor 8",
       "period": "20:00 - 21:30"
     }
   ],
