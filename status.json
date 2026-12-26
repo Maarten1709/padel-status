@@ -1,7 +1,17 @@
 {
-  "timestamp": "2026-12-26T14:41:49.607091",
-  "new_slots": [],
+  "timestamp": "2026-12-26T19:17:05.696687",
+  "new_slots": [
+    {
+      "date": "2026-12-29",
+      "court": "Padel indoor 7"
+    }
+  ],
   "all_slots": [
+    {
+      "date": "2026-12-29",
+      "court": "Padel indoor 7",
+      "period": "20:00 - 21:30"
+    },
     {
       "date": "2027-01-15",
       "court": "Padel indoor 2",
